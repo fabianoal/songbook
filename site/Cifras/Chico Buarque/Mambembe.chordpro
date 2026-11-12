@@ -1,0 +1,47 @@
+{title: Mambembe}
+{artist: Chico Buarque}
+{key: D}
+{time: 2/4}
+{tempo: 93}
+{meta: genre samba}
+{meta: bloco Bossa Nova}
+{meta: rythm User/SAMBA}
+
+{textfont: mono 9}
+intro = D7M(9)  F7(13)  Bb7M  A7  (2x)
+{textfont}
+
+[D7M]No palco, na [F7(13)]praça, no circo
+num [Bb7] banco de jar[A7]dim
+[D7M]Correndo no es[F#7/C#]curo
+Pixado no [Bm7]muro Você [F#7]vai saber de [G6]mim
+
+{soc}
+Mambem[A7]be, ci[F#m7(b5)]gano [B7(b9)]
+Debaixo da [E7(9)] ponte [C7(9)] Can[F#m7]tando [F7(13)]
+Por baixo da [Bb7M] terra [A7]
+Can[D7M]tando [C#m7(♭5)] 
+Na boca do [Bm7(♯13)] povo [A7(♭5)]
+Can[D]tando
+{eoc}
+
+{textfont: mono 9}
+D7M(9)  F7(13)  Bb7M  A7  (2x)
+{textfont}
+
+Mendigo, malandro, moleque
+Mulambo, bem ou mal
+Escravo fugido  ou louco varrido 
+Vou fazer meu festival
+
+Mambembe…
+
+Poeta, palhaço, pirata
+Corisco, errante judeu
+Dormindo na estrada, 
+não é nada, não é nada 
+E esse mundo é todo meu
+
+Mambembe…
+
+

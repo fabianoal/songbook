@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101310"><meta name="description" content="Navegue pelo seu repertório, playlists e cifras.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><title>Songbook</title>
+</head>
+<body>
+  <header class="topbar"><button id="songBack" class="song-back" hidden aria-label="Voltar à lista">‹ <span>Voltar</span></button><a class="brand" href="#home" aria-label="Songbook início"><span class="brand-mark">♫</span><span>songbook</span></a><span id="status" class="status">Carregando repertório…</span></header>
+  <main>
+    <section class="hero"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar música, artista ou playlist" autocomplete="off"><kbd>/</kbd></label>
+    </section>
+    <nav class="tabs" aria-label="Navegação"><button class="tab active" data-view="songs">Músicas</button><button class="tab" data-view="playlists">Playlists</button><button class="tab" data-view="folders">Pastas</button></nav>
+    <section id="crumb" class="crumb" hidden></section><section id="content" aria-live="polite"></section>
+    <footer>Songbook pessoal <span id="generated"></span></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body></html>
