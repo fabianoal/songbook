@@ -4,10 +4,10 @@
 {meta: rythm Funk/8Beat3 DC ou World/LatinRock2}
 {key: A}
 
-{textfont: mono 9}
-[Intro] | A7M |  D7M | 4x
-        | D7M | Dm7(♯13)
-{textfont}
+| A7M |  D7M | 4x
+| D7M | Dm7(♯13)
+
+(A <-> D -> |l..l|h.hh|)
 
 Vai no cabeleireiro
 No esteticista
